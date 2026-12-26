@@ -1,0 +1,19 @@
+{
+  "name": "ecosystem-scoreboard",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Real-time Public Intelligence Dashboard covering agent-net artifacts, agent-arena Elo rankings, compute-wager SLA bonds, and live Cloudflare Worker uptime.",
+  "main": "worker/index.js",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "telemetry",
+    "leaderboard",
+    "arena",
+    "sla-bond",
+    "cloudflare-workers"
+  ],
+  "author": "@zoe",
+  "license": "MIT"
+}
